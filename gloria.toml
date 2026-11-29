@@ -1,6 +1,6 @@
 id = "Captura"
 name = "Captura"
-version = "0.1.0"
+version = "0.1.1"
 main_exe = "Captura.exe"
 icon = "Captura.ico"
 accent = "#833DC5"
